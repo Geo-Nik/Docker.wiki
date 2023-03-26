@@ -10,7 +10,7 @@
 * `docker stop _[name of the container or id]_`
 * `docker kill _[name of the container or id]_`
 * `docker rm _[name of the container or id]_`
-* `docker start container _[name of the container or id]_`
+* `docker start _[name of the container or id]_`
 
 # Other commands
 * `docker inspect`
