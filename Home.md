@@ -16,6 +16,10 @@
 * `sudo docker ps`
 * `docker inspect CONTAINER_ID | grep "IPAddress"`
 * `docker inspect CONTAINER_ID | grep -i "IPaDDreSS"`
+#Copy files from docker to local and back
+* `sudo docker cp sunrise_db_1:/var/lib/postgresql/gis_wgs.gz /home/vnikulishyn/test/gis_wgs.gz`
+* `sudo docker cp /home/vnikulishyn/test/gis_wgs.gz sunrise_db_1:/var/lib/postgresql/gis_wgs.gz`
+* `sudo docker cp /home/vnikulishyn/test/data sunrise_db_1:/var/lib/postgresql/data`
 
 # Fast commands
 * `sudo docker start sunrise_db_1`
